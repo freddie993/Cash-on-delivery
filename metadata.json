@@ -1,0 +1,6 @@
+{
+  "name": "COD Store Template",
+  "description": "A premium, beginner-friendly single-product COD store template with light/dark-mode and Supabase database integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
